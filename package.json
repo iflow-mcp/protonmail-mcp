@@ -1,8 +1,8 @@
 {
-  "name": "protonmail-mcp",
+  "name": "@iflow-mcp/protonmail-mcp",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
+
   "type": "module",
   "bin": {
     "protonmail-mcp": "./build/index.js"
